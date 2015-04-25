@@ -1,1 +1,0 @@
-Learning Windows programming is fun.
